@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aesthetic Calendar</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ <div class="calendar-container">
+        <header class="calendar-header">
+            <div class="calendar-nav">
+                <i class="fas fa-chevron-left prev-month"></i>
+            </div>
+            <h2 id="month-year">Month Year</h2>
+            <div class="calendar-nav">
+                <i class="fas fa-chevron-right next-month"></i>
+            </div>
+        </header>
+
+        <div class="jump-to-container">
+            <label for="month-select">Jump to: </label>
+            <select id="month-select" onchange="jumpToDate()">
+                </select>
+            <select id="year-select" onchange="jumpToDate()">
+            </select>
+        </div>
+        <div class="calendar-weekdays">
+            <div>Sun</div>
+            <div>Mon</div>
+            <div>Tue</div>
+            <div>Wed</div>
+            <div>Thu</div>
+            <div>Fri</div>
+            <div>Sat</div>
+        </div>
+
+        <div class="calendar-days-grid" id="calendar-days-grid">
+            </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
